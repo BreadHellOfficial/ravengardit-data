@@ -1,1 +1,2357 @@
-{}
+{
+ "apprentice boots": {
+  "name": "Apprentice Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Linen Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "apprentice pants": {
+  "name": "Apprentice Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Linen Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Bronze Ingot",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621761683,
+  "notEnough": false
+ },
+ "apprentice robe": {
+  "name": "Apprentice Robe",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Linen Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621761683,
+  "notEnough": false
+ },
+ "assassin pearl": {
+  "name": "Assassin Pearl",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "assassin's scarf": {
+  "name": "Assassin's Scarf",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "ballistic war hammer": {
+  "name": "Ballistic War Hammer",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Maple Lumber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "bandage": {
+  "name": "Bandage",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Fine Medical Cloth",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Medical Tonic",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621784514,
+  "notEnough": false
+ },
+ "bronze dagger": {
+  "name": "Bronze Dagger",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Bronze Ingot",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "bronze necklace": {
+  "name": "Bronze Necklace",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Bronze Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "bronze ring": {
+  "name": "Bronze Ring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "captain sword": {
+  "name": "Captain Sword",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "crimson scarf": {
+  "name": "Crimson Scarf",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 4,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621784514,
+  "notEnough": false
+ },
+ "cursed boots": {
+  "name": "Cursed Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "cursed robe": {
+  "name": "Cursed Robe",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "cursed trousers": {
+  "name": "Cursed Trousers",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "dark staff": {
+  "name": "Dark Staff",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "dark steel dagger": {
+  "name": "Dark Steel Dagger",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark steel greatsword": {
+  "name": "Dark Steel Greatsword",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark steel greaves": {
+  "name": "Dark Steel Greaves",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark steel knife": {
+  "name": "Dark Steel Knife",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark steel plate armor": {
+  "name": "Dark Steel Plate Armor",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 10,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 10,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark steel sabatons": {
+  "name": "Dark Steel Sabatons",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark steel war hammer": {
+  "name": "Dark Steel War Hammer",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "dark tome": {
+  "name": "Dark Tome",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Old Tome",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "ember boots": {
+  "name": "Ember Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Ember Core",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silk Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "ember orb": {
+  "name": "Ember Orb",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Ember Core",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "ember pants": {
+  "name": "Ember Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Ember Core",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "ember robe": {
+  "name": "Ember Robe",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Ember Core",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Linen Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621784514,
+  "notEnough": false
+ },
+ "ember staff": {
+  "name": "Ember Staff",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Ember Core",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Maple Lumber",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "fine orb": {
+  "name": "Fine Orb",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silver Ingot",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "fine staff": {
+  "name": "Fine Staff",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silver Ingot",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "forest jerkin": {
+  "name": "Forest Jerkin",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Treant Log",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "forest orb": {
+  "name": "Forest Orb",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "forest pants": {
+  "name": "Forest Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "forest sandals": {
+  "name": "Forest Sandals",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Moss Fiber",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "forest shoes": {
+  "name": "Forest Shoes",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "forest staff": {
+  "name": "Forest Staff",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Treant Log",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "goblin jerkin": {
+  "name": "Goblin Jerkin",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "goblin sandals": {
+  "name": "Goblin Sandals",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "goblin staff": {
+  "name": "Goblin Staff",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Maple Lumber",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "goblin trousers": {
+  "name": "Goblin Trousers",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "gold dagger": {
+  "name": "Gold Dagger",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Gold Ingot",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Gold Rivets",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "gold earring": {
+  "name": "Gold Earring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Gold Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "gold halberd": {
+  "name": "Gold Halberd",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Gold Ingot",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Gold Rivets",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Maple Lumber",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "health potion": {
+  "name": "Health Potion",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Golden Leaf Root",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621210039,
+  "notEnough": false
+ },
+ "hunter ring": {
+  "name": "Hunter Ring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621210052,
+  "notEnough": false
+ },
+ "hunter's earring": {
+  "name": "Hunter's Earring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621210052,
+  "notEnough": false
+ },
+ "hunter's great bow": {
+  "name": "Hunter's Great Bow",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Ironwood Lumber",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Bowstring",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "hunting knife": {
+  "name": "Hunting Knife",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "knight belt": {
+  "name": "Knight Belt",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "knight's claymore": {
+  "name": "Knight's Claymore",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Maple Lumber",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "leather harness": {
+  "name": "Leather Harness",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 4,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "leather leggings": {
+  "name": "Leather Leggings",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "light leggings": {
+  "name": "Light Leggings",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Linen Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "magic ring": {
+  "name": "Magic Ring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 4,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "marksman jacket": {
+  "name": "Marksman Jacket",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "marksman pants": {
+  "name": "Marksman Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "midnight pants": {
+  "name": "Midnight Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "moss coat": {
+  "name": "Moss Coat",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "moss plate mail": {
+  "name": "Moss Plate Mail",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "moss plate sabatons": {
+  "name": "Moss Plate Sabatons",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "moss shoes": {
+  "name": "Moss Shoes",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "moss tome": {
+  "name": "Moss Tome",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Old Tome",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "noble's belt": {
+  "name": "Noble's Belt",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Gold Rivets",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silk Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "noble's necklace": {
+  "name": "Noble's Necklace",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Gold Rings",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "old belt": {
+  "name": "Old Belt",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx boots": {
+  "name": "Onyx Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silk Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx earring": {
+  "name": "Onyx Earring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx halberd": {
+  "name": "Onyx Halberd",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Maple Lumber",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "onyx orb": {
+  "name": "Onyx Orb",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx pants": {
+  "name": "Onyx Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx ring": {
+  "name": "Onyx Ring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx robe": {
+  "name": "Onyx Robe",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx staff": {
+  "name": "Onyx Staff",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Maple Lumber",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "padded tunic": {
+  "name": "Padded Tunic",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Cotton Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Linen Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Sheepskin",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "plate boots": {
+  "name": "Plate Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "platinum earring": {
+  "name": "Platinum Earring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "raider harness": {
+  "name": "Raider Harness",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "raider leggings": {
+  "name": "Raider Leggings",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "rampart shield": {
+  "name": "Rampart Shield",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "rogue boots": {
+  "name": "Rogue Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "rogue coat": {
+  "name": "Rogue Coat",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 4,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "rogue sash": {
+  "name": "Rogue Sash",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "royal dagger": {
+  "name": "Royal Dagger",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "shade coat": {
+  "name": "Shade Coat",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "shade leggings": {
+  "name": "Shade Leggings",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Enchanted Cloth",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "shaman boots": {
+  "name": "Shaman Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "shaman pants": {
+  "name": "Shaman Pants",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "silk sash": {
+  "name": "Silk Sash",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "silver ring": {
+  "name": "Silver Ring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "silver sword": {
+  "name": "Silver Sword",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silver Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "silver war hammer": {
+  "name": "Silver War Hammer",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Silver Ingot",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Ash Lumber",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "sorcerer boots": {
+  "name": "Sorcerer Boots",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "sorcerer trousers": {
+  "name": "Sorcerer Trousers",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "steel greataxe": {
+  "name": "Steel Greataxe",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "steel greatsword": {
+  "name": "Steel Greatsword",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "steel mace": {
+  "name": "Steel Mace",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "steel sword": {
+  "name": "Steel Sword",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "stiletto dagger": {
+  "name": "Stiletto Dagger",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "topaz earring": {
+  "name": "Topaz Earring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Gold Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "war earring": {
+  "name": "War Earring",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621210052,
+  "notEnough": false
+ },
+ "war harness": {
+  "name": "War Harness",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "war leggings": {
+  "name": "War Leggings",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "warrior belt": {
+  "name": "Warrior Belt",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "wraith belt": {
+  "name": "Wraith Belt",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Wraith Cloth",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Wraith Essence",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "wraith orb": {
+  "name": "Wraith Orb",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Wraith Cloth",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Wraith Essence",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "wraith pendant": {
+  "name": "Wraith Pendant",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 0,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797621183962,
+  "notEnough": false
+ }
+}

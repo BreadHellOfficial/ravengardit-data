@@ -1,1 +1,10 @@
-{}
+{
+ "onyx boots": {
+  "name": "Onyx Boots",
+  "times": 1,
+  "lastSeen": 1797621802000,
+  "outcomes": {
+   "Hardened Leather x1, Onyx Shard x1, Silk Cloth x1": 1
+  }
+ }
+}
