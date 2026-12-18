@@ -1,0 +1,19 @@
+name: Share Ravengardit data
+description: Add your salvage results and recipes to the shared list (the Ravengardit mod fills this in for you).
+title: "[data] Shared salvages + recipes"
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In Minecraft: **Esc → Ravengardit by BreadHell → Data → Share my data**.
+        That copies your data. Paste it in the box below and press **Submit new issue**.
+        It's checked and merged automatically within a minute or two.
+  - type: textarea
+    id: data
+    attributes:
+      label: Your data
+      description: Paste here (Ctrl+V). Don't edit it.
+      render: json
+    validations:
+      required: true

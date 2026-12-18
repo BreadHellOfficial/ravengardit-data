@@ -1,0 +1,54 @@
+name: Merge shared data
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: merge-shared-data
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: contains(github.event.issue.labels.*.name, 'data') || startsWith(github.event.issue.title, '[data]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Merge the pasted data
+        id: merge
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python3 .github/scripts/merge.py
+
+      - name: Commit
+        if: steps.merge.outputs.changed == 'true'
+        run: |
+          git config user.name "ravengardit-bot"
+          git config user.email "ravengardit-bot@users.noreply.github.com"
+          git add data/
+          git commit -m "Merge shared data from #${{ github.event.issue.number }}"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+
+      - name: Reply and close
+        uses: actions/github-script@v7
+        env:
+          SUMMARY: ${{ steps.merge.outputs.summary }}
+          OK: ${{ steps.merge.outputs.ok }}
+        with:
+          script: |
+            const ok = process.env.OK === 'true';
+            await github.rest.issues.createComment({
+              owner: context.repo.owner, repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: (ok ? 'Thanks! ' : 'Could not read this: ') + process.env.SUMMARY,
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner, repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed', state_reason: ok ? 'completed' : 'not_planned',
+            });
