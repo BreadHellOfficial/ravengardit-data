@@ -1,4 +1,4 @@
-"""Merges Ravengardit data pasted into a GitHub issue into data/recipes.json and data/salvages.json.
+"""Merges Ravengardit data pasted into a GitHub issue into data/recipes.json, data/salvages.json and data/items.json.
 
 Rules (so nobody can wipe or spam the shared list):
 - only adds: new items, new salvage results, new recipes; nothing is ever deleted
@@ -64,7 +64,8 @@ def main():
 
     salv = load("data/salvages.json")
     reci = load("data/recipes.json")
-    new_items = new_results = new_recipes = 0
+    items = load("data/items.json")
+    new_items = new_results = new_recipes = new_details = 0
 
     for entry in list((sub.get("salvages") or {}).values())[:MAX_ITEMS]:
         if not isinstance(entry, dict):
@@ -121,15 +122,54 @@ def main():
                 "notEnough": False,
             }
 
-    changed = new_items or new_results or new_recipes
+    # item details: type, classes, rarity, main stat. Only facts about items; fills blanks, never overwrites.
+    KINDS = {"WEAPON", "ARMOR", "ACCESSORY", "MATERIAL", "OTHER"}
+    CLASS_OK = re.compile(r"^[A-Z]{3,16}$")
+    for it in list((sub.get("items") or {}).values())[:MAX_ITEMS]:
+        if not isinstance(it, dict):
+            continue
+        name = clean(it.get("name"))
+        if not name:
+            continue
+        kind = it.get("kind") if it.get("kind") in KINDS else None
+        classes = [c for c in (it.get("classes") or [])[:4] if isinstance(c, str) and CLASS_OK.match(c)]
+        rarity = it.get("rarity") if isinstance(it.get("rarity"), str) and CLASS_OK.match(it.get("rarity")) else None
+        try:
+            stat = float(it.get("mainStat") or 0)
+        except (TypeError, ValueError):
+            stat = 0
+        stat = stat if 0 < stat < 100000 else 0
+        stat_kind = it.get("statKind") if it.get("statKind") in ("damage", "defense") else None
+        k = key(name)
+        cur = items.get(k)
+        if cur is None:
+            items[k] = {"name": name, "kind": kind, "classes": classes, "rarity": rarity,
+                        "mainStat": stat, "statKind": stat_kind if stat else None}
+            new_details += 1
+            continue
+        filled = False
+        if (not cur.get("kind") or cur.get("kind") == "OTHER") and kind and kind != "OTHER":
+            cur["kind"] = kind; filled = True
+        if not cur.get("classes") and classes:
+            cur["classes"] = classes; filled = True
+        if not cur.get("rarity") and rarity:
+            cur["rarity"] = rarity; filled = True
+        if not cur.get("mainStat") and stat:
+            cur["mainStat"] = stat; cur["statKind"] = stat_kind; filled = True
+        if filled:
+            new_details += 1
+
+    changed = new_items or new_results or new_recipes or new_details
     if changed:
         with open("data/salvages.json", "w", encoding="utf-8") as f:
             json.dump(dict(sorted(salv.items())), f, indent=1, ensure_ascii=False)
         with open("data/recipes.json", "w", encoding="utf-8") as f:
             json.dump(dict(sorted(reci.items())), f, indent=1, ensure_ascii=False)
+        with open("data/items.json", "w", encoding="utf-8") as f:
+            json.dump(dict(sorted(items.items())), f, indent=1, ensure_ascii=False)
     out("ok", "true")
     out("changed", "true" if changed else "false")
-    out("summary", f"added {new_items} new items, {new_results} new salvage results and {new_recipes} new recipes."
+    out("summary", f"added {new_items} new items, {new_results} new salvage results, {new_recipes} new recipes and {new_details} item details."
         if changed else "nothing new this time - the shared list already had all of it.")
 
 
