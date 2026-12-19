@@ -1,4 +1,20 @@
 {
+ "forest trousers": {
+  "name": "Forest Trousers",
+  "times": 1,
+  "lastSeen": 1797634625492,
+  "outcomes": {
+   "Enchanted Cloth x2, Moss Fiber x2": 1
+  }
+ },
+ "heavy belt": {
+  "name": "Heavy Belt",
+  "times": 1,
+  "lastSeen": 1797634713168,
+  "outcomes": {
+   "Dark Leather x2, Dark Steel Rivets x3": 1
+  }
+ },
  "onyx boots": {
   "name": "Onyx Boots",
   "times": 1,

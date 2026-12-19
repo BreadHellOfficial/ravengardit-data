@@ -1,1 +1,2368 @@
-{}
+{
+ "alexandrite gemstone": {
+  "name": "Alexandrite Gemstone",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "apple": {
+  "name": "Apple",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "apprentice boots": {
+  "name": "Apprentice Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 5.0,
+  "statKind": "defense"
+ },
+ "apprentice orb": {
+  "name": "Apprentice Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "SORCERER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "apprentice pants": {
+  "name": "Apprentice Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 9.0,
+  "statKind": "defense"
+ },
+ "apprentice robe": {
+  "name": "Apprentice Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 8.0,
+  "statKind": "defense"
+ },
+ "ash bow": {
+  "name": "Ash Bow",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "HUNTER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "ash lumber": {
+  "name": "Ash Lumber",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "assassin pearl": {
+  "name": "Assassin Pearl",
+  "kind": "MATERIAL",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "assassin's scarf": {
+  "name": "Assassin's Scarf",
+  "kind": "MATERIAL",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "ballistic war hammer": {
+  "name": "Ballistic War Hammer",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 69.0,
+  "statKind": "damage"
+ },
+ "bandage": {
+  "name": "Bandage",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "basic bandage": {
+  "name": "Basic Bandage",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "blood root": {
+  "name": "Blood Root",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "blueprint sorting": {
+  "name": "Blueprint Sorting",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": null,
+  "mainStat": 0,
+  "statKind": null
+ },
+ "bone fragment": {
+  "name": "Bone Fragment",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "bronze dagger": {
+  "name": "Bronze Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 31.0,
+  "statKind": "damage"
+ },
+ "bronze greatsword": {
+  "name": "Bronze Greatsword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 41.0,
+  "statKind": "damage"
+ },
+ "bronze ingot": {
+  "name": "Bronze Ingot",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "bronze necklace": {
+  "name": "Bronze Necklace",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "bronze ring": {
+  "name": "Bronze Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 6.0,
+  "statKind": "damage"
+ },
+ "bronze sword": {
+  "name": "Bronze Sword",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 34.0,
+  "statKind": "damage"
+ },
+ "bronze war hammer": {
+  "name": "Bronze War Hammer",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 45.0,
+  "statKind": "damage"
+ },
+ "captain sword": {
+  "name": "Captain Sword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 50.0,
+  "statKind": "damage"
+ },
+ "chaos ring": {
+  "name": "Chaos Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE"
+  ],
+  "rarity": "RARE",
+  "mainStat": 15.0,
+  "statKind": "damage"
+ },
+ "citrine gemstone": {
+  "name": "Citrine Gemstone",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "cloth shirt": {
+  "name": "Cloth Shirt",
+  "kind": "OTHER",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 3.0,
+  "statKind": "defense"
+ },
+ "cotton cloth": {
+  "name": "Cotton Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "crafting": {
+  "name": "Crafting",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": null,
+  "mainStat": 0,
+  "statKind": null
+ },
+ "crimson scarf": {
+  "name": "Crimson Scarf",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "crystal": {
+  "name": "Crystal",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "cursed boots": {
+  "name": "Cursed Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "cursed essence": {
+  "name": "Cursed Essence",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "cursed gorget": {
+  "name": "Cursed Gorget",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 4.0,
+  "statKind": "defense"
+ },
+ "cursed iron rings": {
+  "name": "Cursed Iron Rings",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "cursed iron sheet": {
+  "name": "Cursed Iron Sheet",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "cursed robe": {
+  "name": "Cursed Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 19.0,
+  "statKind": "defense"
+ },
+ "cursed trousers": {
+  "name": "Cursed Trousers",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 16.0,
+  "statKind": "defense"
+ },
+ "dark crystal": {
+  "name": "Dark Crystal",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 65.0,
+  "statKind": "damage"
+ },
+ "dark leather": {
+  "name": "Dark Leather",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "dark staff": {
+  "name": "Dark Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 70.0,
+  "statKind": "damage"
+ },
+ "dark steel dagger": {
+  "name": "Dark Steel Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "dark steel greatsword": {
+  "name": "Dark Steel Greatsword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 58.0,
+  "statKind": "damage"
+ },
+ "dark steel greaves": {
+  "name": "Dark Steel Greaves",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 28.0,
+  "statKind": "defense"
+ },
+ "dark steel ingot": {
+  "name": "Dark Steel Ingot",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "dark steel knife": {
+  "name": "Dark Steel Knife",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "HUNTER",
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 27.0,
+  "statKind": "damage"
+ },
+ "dark steel plate armor": {
+  "name": "Dark Steel Plate Armor",
+  "kind": "OTHER",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 36.0,
+  "statKind": "defense"
+ },
+ "dark steel rings": {
+  "name": "Dark Steel Rings",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "dark steel rivets": {
+  "name": "Dark Steel Rivets",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "dark steel sabatons": {
+  "name": "Dark Steel Sabatons",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 29.0,
+  "statKind": "defense"
+ },
+ "dark steel sheet": {
+  "name": "Dark Steel Sheet",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "dark steel war hammer": {
+  "name": "Dark Steel War Hammer",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 72.0,
+  "statKind": "damage"
+ },
+ "dark tome": {
+  "name": "Dark Tome",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 50.0,
+  "statKind": "damage"
+ },
+ "doublet": {
+  "name": "Doublet",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 10.0,
+  "statKind": "defense"
+ },
+ "elm bow": {
+  "name": "Elm Bow",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 45.0,
+  "statKind": "damage"
+ },
+ "elm lumber": {
+  "name": "Elm Lumber",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "ember boots": {
+  "name": "Ember Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 7.0,
+  "statKind": "defense"
+ },
+ "ember core": {
+  "name": "Ember Core",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "ember orb": {
+  "name": "Ember Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 45.45,
+  "statKind": "damage"
+ },
+ "ember pants": {
+  "name": "Ember Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 9.0,
+  "statKind": "defense"
+ },
+ "ember robe": {
+  "name": "Ember Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 13.0,
+  "statKind": "defense"
+ },
+ "ember staff": {
+  "name": "Ember Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 52.0,
+  "statKind": "damage"
+ },
+ "ember tome": {
+  "name": "Ember Tome",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "emerald jewel": {
+  "name": "Emerald Jewel",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "enchanted bowstring": {
+  "name": "Enchanted Bowstring",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "enchanted cloth": {
+  "name": "Enchanted Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "enchanted medical cloth": {
+  "name": "Enchanted Medical Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "fine medical cloth": {
+  "name": "Fine Medical Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "fine orb": {
+  "name": "Fine Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 49.0,
+  "statKind": "damage"
+ },
+ "fine staff": {
+  "name": "Fine Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 56.0,
+  "statKind": "damage"
+ },
+ "forest jerkin": {
+  "name": "Forest Jerkin",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 19.0,
+  "statKind": "defense"
+ },
+ "forest orb": {
+  "name": "Forest Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 81.0,
+  "statKind": "damage"
+ },
+ "forest pants": {
+  "name": "Forest Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "forest sandals": {
+  "name": "Forest Sandals",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "forest shoes": {
+  "name": "Forest Shoes",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 17.0,
+  "statKind": "defense"
+ },
+ "forest staff": {
+  "name": "Forest Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 85.0,
+  "statKind": "damage"
+ },
+ "forest trousers": {
+  "name": "Forest Trousers",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "goblin jerkin": {
+  "name": "Goblin Jerkin",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 20.0,
+  "statKind": "defense"
+ },
+ "goblin metal rivets": {
+  "name": "Goblin Metal Rivets",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "goblin orb": {
+  "name": "Goblin Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 78.0,
+  "statKind": "damage"
+ },
+ "goblin sandals": {
+  "name": "Goblin Sandals",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "goblin staff": {
+  "name": "Goblin Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 82.0,
+  "statKind": "damage"
+ },
+ "goblin trousers": {
+  "name": "Goblin Trousers",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "gold dagger": {
+  "name": "Gold Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 30.9,
+  "statKind": "damage"
+ },
+ "gold earring": {
+  "name": "Gold Earring",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "gold greataxe": {
+  "name": "Gold Greataxe",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 50.0,
+  "statKind": "damage"
+ },
+ "gold halberd": {
+  "name": "Gold Halberd",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 45.0,
+  "statKind": "damage"
+ },
+ "gold ingot": {
+  "name": "Gold Ingot",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "gold ring": {
+  "name": "Gold Ring",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 8.0,
+  "statKind": "damage"
+ },
+ "gold rings": {
+  "name": "Gold Rings",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "gold rivets": {
+  "name": "Gold Rivets",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "gold sword": {
+  "name": "Gold Sword",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 46.0,
+  "statKind": "damage"
+ },
+ "gold war hammer": {
+  "name": "Gold War Hammer",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 58.0,
+  "statKind": "damage"
+ },
+ "golden goblet": {
+  "name": "Golden Goblet",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "golden leaf root": {
+  "name": "Golden Leaf Root",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "great war hammer": {
+  "name": "Great War Hammer",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 60.0,
+  "statKind": "damage"
+ },
+ "hardened leather": {
+  "name": "Hardened Leather",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "healing herb": {
+  "name": "Healing Herb",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "health potion": {
+  "name": "Health Potion",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "heavy belt": {
+  "name": "Heavy Belt",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 17.0,
+  "statKind": "defense"
+ },
+ "herbal extract": {
+  "name": "Herbal Extract",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "herbal root": {
+  "name": "Herbal Root",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "hunter ring": {
+  "name": "Hunter Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE",
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 16.0,
+  "statKind": "damage"
+ },
+ "hunter's earring": {
+  "name": "Hunter's Earring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE",
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 5.0,
+  "statKind": "damage"
+ },
+ "hunter's great bow": {
+  "name": "Hunter's Great Bow",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 81.0,
+  "statKind": "damage"
+ },
+ "hunter's necklace": {
+  "name": "Hunter's Necklace",
+  "kind": "ACCESSORY",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "hunting knife": {
+  "name": "Hunting Knife",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "HUNTER",
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 25.0,
+  "statKind": "damage"
+ },
+ "iron dagger": {
+  "name": "Iron Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 27.0,
+  "statKind": "damage"
+ },
+ "iron greatsword": {
+  "name": "Iron Greatsword",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 37.0,
+  "statKind": "damage"
+ },
+ "iron halberd": {
+  "name": "Iron Halberd",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "iron ingot": {
+  "name": "Iron Ingot",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "iron knife": {
+  "name": "Iron Knife",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 18.0,
+  "statKind": "damage"
+ },
+ "iron mace": {
+  "name": "Iron Mace",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 39.0,
+  "statKind": "damage"
+ },
+ "iron rivets": {
+  "name": "Iron Rivets",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "iron sword": {
+  "name": "Iron Sword",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 35.4,
+  "statKind": "damage"
+ },
+ "ironwood lumber": {
+  "name": "Ironwood Lumber",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "knight belt": {
+  "name": "Knight Belt",
+  "kind": "ACCESSORY",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 24.0,
+  "statKind": "defense"
+ },
+ "knight's amulet": {
+  "name": "Knight's Amulet",
+  "kind": "ACCESSORY",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 7.0,
+  "statKind": "defense"
+ },
+ "knight's claymore": {
+  "name": "Knight's Claymore",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 51.0,
+  "statKind": "damage"
+ },
+ "knight's sword": {
+  "name": "Knight's Sword",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 39.0,
+  "statKind": "damage"
+ },
+ "leather belt": {
+  "name": "Leather Belt",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 5.0,
+  "statKind": "defense"
+ },
+ "leather harness": {
+  "name": "Leather Harness",
+  "kind": "OTHER",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 19.38,
+  "statKind": "defense"
+ },
+ "leather leggings": {
+  "name": "Leather Leggings",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT",
+   "HUNTER",
+   "ASSASSIN",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 9.0,
+  "statKind": "defense"
+ },
+ "leather strips": {
+  "name": "Leather Strips",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "light boots": {
+  "name": "Light Boots",
+  "kind": "ARMOR",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 9.0,
+  "statKind": "defense"
+ },
+ "light leggings": {
+  "name": "Light Leggings",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER",
+   "ASSASSIN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 13.0,
+  "statKind": "defense"
+ },
+ "linen cloth": {
+  "name": "Linen Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "mage hat": {
+  "name": "Mage Hat",
+  "kind": "ARMOR",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "magic necklace": {
+  "name": "Magic Necklace",
+  "kind": "ACCESSORY",
+  "classes": [
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "magic ring": {
+  "name": "Magic Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "damage"
+ },
+ "maple lumber": {
+  "name": "Maple Lumber",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "marksman jacket": {
+  "name": "Marksman Jacket",
+  "kind": "MATERIAL",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 22.0,
+  "statKind": "defense"
+ },
+ "marksman pants": {
+  "name": "Marksman Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 17.0,
+  "statKind": "defense"
+ },
+ "medical cloth": {
+  "name": "Medical Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "medical tonic": {
+  "name": "Medical Tonic",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "midnight pants": {
+  "name": "Midnight Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 16.0,
+  "statKind": "defense"
+ },
+ "moss coat": {
+  "name": "Moss Coat",
+  "kind": "ARMOR",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "moss crakows": {
+  "name": "Moss Crakows",
+  "kind": "OTHER",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 14.0,
+  "statKind": "defense"
+ },
+ "moss fiber": {
+  "name": "Moss Fiber",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "moss plate mail": {
+  "name": "Moss Plate Mail",
+  "kind": "OTHER",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 31.0,
+  "statKind": "defense"
+ },
+ "moss plate sabatons": {
+  "name": "Moss Plate Sabatons",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 25.0,
+  "statKind": "defense"
+ },
+ "moss robe": {
+  "name": "Moss Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 19.0,
+  "statKind": "defense"
+ },
+ "moss shoes": {
+  "name": "Moss Shoes",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 13.0,
+  "statKind": "defense"
+ },
+ "moss tome": {
+  "name": "Moss Tome",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 54.0,
+  "statKind": "damage"
+ },
+ "noble's belt": {
+  "name": "Noble's Belt",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 10.0,
+  "statKind": "defense"
+ },
+ "noble's necklace": {
+  "name": "Noble's Necklace",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "oak bow": {
+  "name": "Oak Bow",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 51.0,
+  "statKind": "damage"
+ },
+ "old belt": {
+  "name": "Old Belt",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 8.0,
+  "statKind": "defense"
+ },
+ "old boots": {
+  "name": "Old Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "WARRIOR",
+   "SHAMAN",
+   "ASSASSIN",
+   "SORCERER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 1.0,
+  "statKind": "defense"
+ },
+ "old tome": {
+  "name": "Old Tome",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "onyx boots": {
+  "name": "Onyx Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 12.0,
+  "statKind": "defense"
+ },
+ "onyx earring": {
+  "name": "Onyx Earring",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "onyx halberd": {
+  "name": "Onyx Halberd",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 54.0,
+  "statKind": "damage"
+ },
+ "onyx orb": {
+  "name": "Onyx Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 61.48,
+  "statKind": "damage"
+ },
+ "onyx pants": {
+  "name": "Onyx Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 10.0,
+  "statKind": "defense"
+ },
+ "onyx ring": {
+  "name": "Onyx Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 9.0,
+  "statKind": "damage"
+ },
+ "onyx robe": {
+  "name": "Onyx Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 15.0,
+  "statKind": "defense"
+ },
+ "onyx scepter": {
+  "name": "Onyx Scepter",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 37.0,
+  "statKind": "damage"
+ },
+ "onyx shard": {
+  "name": "Onyx Shard",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "onyx staff": {
+  "name": "Onyx Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 59.0,
+  "statKind": "damage"
+ },
+ "onyx tome": {
+  "name": "Onyx Tome",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SHAMAN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 42.0,
+  "statKind": "damage"
+ },
+ "opal gemstone": {
+  "name": "Opal Gemstone",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "padded leggings": {
+  "name": "Padded Leggings",
+  "kind": "ARMOR",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 10.5,
+  "statKind": "defense"
+ },
+ "padded tunic": {
+  "name": "Padded Tunic",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER",
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 12.0,
+  "statKind": "defense"
+ },
+ "parchment": {
+  "name": "Parchment",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "pearl": {
+  "name": "Pearl",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "plate boots": {
+  "name": "Plate Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 23.0,
+  "statKind": "defense"
+ },
+ "platinum earring": {
+  "name": "Platinum Earring",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "quilted leggings": {
+  "name": "Quilted Leggings",
+  "kind": "ARMOR",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 10.0,
+  "statKind": "defense"
+ },
+ "raider harness": {
+  "name": "Raider Harness",
+  "kind": "OTHER",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 25.0,
+  "statKind": "defense"
+ },
+ "raider leggings": {
+  "name": "Raider Leggings",
+  "kind": "ARMOR",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 21.0,
+  "statKind": "defense"
+ },
+ "rampart shield": {
+  "name": "Rampart Shield",
+  "kind": "WEAPON",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "raven hood": {
+  "name": "Raven Hood",
+  "kind": "ARMOR",
+  "classes": [],
+  "rarity": "LEGENDARY",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "refined extract": {
+  "name": "Refined Extract",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "reinforced ash bow": {
+  "name": "Reinforced Ash Bow",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 40.0,
+  "statKind": "damage"
+ },
+ "reinforced shield": {
+  "name": "Reinforced Shield",
+  "kind": "WEAPON",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "restorative essence": {
+  "name": "Restorative Essence",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "resurrection sigil": {
+  "name": "Resurrection Sigil",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "rogue boots": {
+  "name": "Rogue Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 14.0,
+  "statKind": "defense"
+ },
+ "rogue coat": {
+  "name": "Rogue Coat",
+  "kind": "ARMOR",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 16.0,
+  "statKind": "defense"
+ },
+ "rogue sash": {
+  "name": "Rogue Sash",
+  "kind": "MATERIAL",
+  "classes": [
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 14.0,
+  "statKind": "defense"
+ },
+ "royal dagger": {
+  "name": "Royal Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 29.0,
+  "statKind": "damage"
+ },
+ "ruby jewel": {
+  "name": "Ruby Jewel",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "rusty dagger": {
+  "name": "Rusty Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 24.0,
+  "statKind": "damage"
+ },
+ "rusty greatsword": {
+  "name": "Rusty Greatsword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 39.0,
+  "statKind": "damage"
+ },
+ "rusty halberd": {
+  "name": "Rusty Halberd",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 37.0,
+  "statKind": "damage"
+ },
+ "rusty knife": {
+  "name": "Rusty Knife",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "HUNTER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 9.0,
+  "statKind": "damage"
+ },
+ "rusty mace": {
+  "name": "Rusty Mace",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 27.0,
+  "statKind": "damage"
+ },
+ "sapphire jewel": {
+  "name": "Sapphire Jewel",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "shade coat": {
+  "name": "Shade Coat",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 19.0,
+  "statKind": "defense"
+ },
+ "shade leggings": {
+  "name": "Shade Leggings",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 17.0,
+  "statKind": "defense"
+ },
+ "shadow ring": {
+  "name": "Shadow Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 17.0,
+  "statKind": "damage"
+ },
+ "shaman boots": {
+  "name": "Shaman Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "shaman pants": {
+  "name": "Shaman Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ },
+ "shaman robe": {
+  "name": "Shaman Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 19.0,
+  "statKind": "defense"
+ },
+ "sheepskin": {
+  "name": "Sheepskin",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "shield earring": {
+  "name": "Shield Earring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 10.0,
+  "statKind": "defense"
+ },
+ "silk cloth": {
+  "name": "Silk Cloth",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "silk sash": {
+  "name": "Silk Sash",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 9.0,
+  "statKind": "defense"
+ },
+ "silk thread": {
+  "name": "Silk Thread",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "silver dagger": {
+  "name": "Silver Dagger",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 27.0,
+  "statKind": "damage"
+ },
+ "silver goblet": {
+  "name": "Silver Goblet",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "silver greataxe": {
+  "name": "Silver Greataxe",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 42.4,
+  "statKind": "damage"
+ },
+ "silver greatsword": {
+  "name": "Silver Greatsword",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "silver ingot": {
+  "name": "Silver Ingot",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "silver knife": {
+  "name": "Silver Knife",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 17.0,
+  "statKind": "damage"
+ },
+ "silver mace": {
+  "name": "Silver Mace",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 30.0,
+  "statKind": "damage"
+ },
+ "silver ring": {
+  "name": "Silver Ring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 7.0,
+  "statKind": "damage"
+ },
+ "silver rings": {
+  "name": "Silver Rings",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "silver rivets": {
+  "name": "Silver Rivets",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "silver sword": {
+  "name": "Silver Sword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 36.0,
+  "statKind": "damage"
+ },
+ "silver war hammer": {
+  "name": "Silver War Hammer",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 55.0,
+  "statKind": "damage"
+ },
+ "silverwood bow": {
+  "name": "Silverwood Bow",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 56.84,
+  "statKind": "damage"
+ },
+ "soldier's sabatons": {
+  "name": "Soldier's Sabatons",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 19.26,
+  "statKind": "defense"
+ },
+ "sorcerer boots": {
+  "name": "Sorcerer Boots",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 12.0,
+  "statKind": "defense"
+ },
+ "sorcerer trousers": {
+  "name": "Sorcerer Trousers",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 13.0,
+  "statKind": "defense"
+ },
+ "spiked mace": {
+  "name": "Spiked Mace",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 43.0,
+  "statKind": "damage"
+ },
+ "steel dagger": {
+  "name": "Steel Dagger",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 30.0,
+  "statKind": "damage"
+ },
+ "steel greataxe": {
+  "name": "Steel Greataxe",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 56.0,
+  "statKind": "damage"
+ },
+ "steel greatsword": {
+  "name": "Steel Greatsword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 54.0,
+  "statKind": "damage"
+ },
+ "steel halberd": {
+  "name": "Steel Halberd",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 48.0,
+  "statKind": "damage"
+ },
+ "steel ingot": {
+  "name": "Steel Ingot",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "steel mace": {
+  "name": "Steel Mace",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 45.0,
+  "statKind": "damage"
+ },
+ "steel rivets": {
+  "name": "Steel Rivets",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "steel sword": {
+  "name": "Steel Sword",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "KNIGHT"
+  ],
+  "rarity": "RARE",
+  "mainStat": 48.0,
+  "statKind": "damage"
+ },
+ "steel war hammer": {
+  "name": "Steel War Hammer",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 65.52,
+  "statKind": "damage"
+ },
+ "stiletto dagger": {
+  "name": "Stiletto Dagger",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "ASSASSIN"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 31.0,
+  "statKind": "damage"
+ },
+ "stone war hammer": {
+  "name": "Stone War Hammer",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "COMMON",
+  "mainStat": 43.0,
+  "statKind": "damage"
+ },
+ "stronghold key": {
+  "name": "Stronghold Key",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "LEGENDARY",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "studded breeches": {
+  "name": "Studded Breeches",
+  "kind": "OTHER",
+  "classes": [
+   "WARRIOR",
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 15.0,
+  "statKind": "defense"
+ },
+ "superior extract": {
+  "name": "Superior Extract",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "topaz": {
+  "name": "Topaz",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "topaz earring": {
+  "name": "Topaz Earring",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "treant log": {
+  "name": "Treant Log",
+  "kind": "MATERIAL",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "war bow": {
+  "name": "War Bow",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 46.0,
+  "statKind": "damage"
+ },
+ "war earring": {
+  "name": "War Earring",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 3.0,
+  "statKind": "damage"
+ },
+ "war harness": {
+  "name": "War Harness",
+  "kind": "OTHER",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 22.0,
+  "statKind": "defense"
+ },
+ "war leggings": {
+  "name": "War Leggings",
+  "kind": "ARMOR",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 21.0,
+  "statKind": "defense"
+ },
+ "war-torn greataxe": {
+  "name": "War-Torn Greataxe",
+  "kind": "WEAPON",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 52.0,
+  "statKind": "damage"
+ },
+ "warrior belt": {
+  "name": "Warrior Belt",
+  "kind": "ACCESSORY",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 16.0,
+  "statKind": "defense"
+ },
+ "warrior's chain necklace": {
+  "name": "Warrior's Chain Necklace",
+  "kind": "ACCESSORY",
+  "classes": [
+   "MAGE",
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 4.0,
+  "statKind": "damage"
+ },
+ "weathered coat": {
+  "name": "Weathered Coat",
+  "kind": "ARMOR",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 3.0,
+  "statKind": "defense"
+ },
+ "weathered pants": {
+  "name": "Weathered Pants",
+  "kind": "ARMOR",
+  "classes": [
+   "WARRIOR",
+   "HUNTER",
+   "ASSASSIN",
+   "SORCERER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 3.0,
+  "statKind": "defense"
+ },
+ "weathered robe": {
+  "name": "Weathered Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 3.0,
+  "statKind": "defense"
+ },
+ "wooden staff": {
+  "name": "Wooden Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "COMMON",
+  "mainStat": 40.0,
+  "statKind": "damage"
+ },
+ "wraith belt": {
+  "name": "Wraith Belt",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 24.0,
+  "statKind": "defense"
+ },
+ "wraith cloth": {
+  "name": "Wraith Cloth",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "wraith essence": {
+  "name": "Wraith Essence",
+  "kind": "OTHER",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "wraith orb": {
+  "name": "Wraith Orb",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 76.0,
+  "statKind": "damage"
+ },
+ "wraith pendant": {
+  "name": "Wraith Pendant",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 0,
+  "statKind": null
+ },
+ "wraith tome": {
+  "name": "Wraith Tome",
+  "kind": "WEAPON",
+  "classes": [
+   "MAGE",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 58.0,
+  "statKind": "damage"
+ },
+ "wraithcaller robe": {
+  "name": "Wraithcaller Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 18.0,
+  "statKind": "defense"
+ }
+}

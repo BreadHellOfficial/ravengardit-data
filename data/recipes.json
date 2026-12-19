@@ -249,6 +249,31 @@
   "lastSeen": 1797617524165,
   "notEnough": false
  },
+ "chaos ring": {
+  "name": "Chaos Ring",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rings",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819291,
+  "notEnough": false
+ },
  "crimson scarf": {
   "name": "Crimson Scarf",
   "rarity": null,
@@ -284,6 +309,31 @@
   "lastSeen": 1797621183962,
   "notEnough": false
  },
+ "cursed gorget": {
+  "name": "Cursed Gorget",
+  "rarity": null,
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Cursed Iron Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Cursed Essence",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Cursed Iron Sheet",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797624701668,
+  "notEnough": false
+ },
  "cursed robe": {
   "name": "Cursed Robe",
   "rarity": null,
@@ -312,6 +362,31 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "dark crystal": {
+  "name": "Dark Crystal",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rings",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819031,
   "notEnough": false
  },
  "dark staff": {
@@ -624,6 +699,31 @@
   "lastSeen": 1797617524165,
   "notEnough": false
  },
+ "ember tome": {
+  "name": "Ember Tome",
+  "rarity": "UNCOMMON",
+  "classTag": "SHAMAN",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Parchment",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Silk Cloth",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Ember Core",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634565469,
+  "notEnough": false
+ },
  "fine orb": {
   "name": "Fine Orb",
   "rarity": null,
@@ -799,6 +899,26 @@
   "lastSeen": 1797617524165,
   "notEnough": false
  },
+ "forest trousers": {
+  "name": "Forest Trousers",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 4,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634784774,
+  "notEnough": false
+ },
  "goblin jerkin": {
   "name": "Goblin Jerkin",
   "rarity": null,
@@ -812,6 +932,31 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "goblin orb": {
+  "name": "Goblin Orb",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Bone Fragment",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819291,
   "notEnough": false
  },
  "goblin sandals": {
@@ -944,6 +1089,26 @@
   "lastSeen": 1797621210039,
   "notEnough": false
  },
+ "heavy belt": {
+  "name": "Heavy Belt",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 5,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634721138,
+  "notEnough": false
+ },
  "hunter ring": {
   "name": "Hunter Ring",
   "rarity": null,
@@ -994,6 +1159,26 @@
   "lastSeen": 1797621170178,
   "notEnough": false
  },
+ "hunter's necklace": {
+  "name": "Hunter's Necklace",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rings",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819308,
+  "notEnough": false
+ },
  "hunting knife": {
   "name": "Hunting Knife",
   "rarity": null,
@@ -1042,6 +1227,26 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "knight's amulet": {
+  "name": "Knight's Amulet",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rings",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819308,
   "notEnough": false
  },
  "knight's claymore": {
@@ -1127,6 +1332,31 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "magic necklace": {
+  "name": "Magic Necklace",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rings",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819291,
   "notEnough": false
  },
  "magic ring": {
@@ -1302,6 +1532,26 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "moss robe": {
+  "name": "Moss Robe",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Moss Fiber",
+    "need": 4,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634784774,
   "notEnough": false
  },
  "moss shoes": {
@@ -1574,6 +1824,31 @@
   "lastSeen": 1797621780944,
   "notEnough": false
  },
+ "onyx scepter": {
+  "name": "Onyx Scepter",
+  "rarity": "UNCOMMON",
+  "classTag": "SHAMAN",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Elm Lumber",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silver Rivets",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
+  "notEnough": false
+ },
  "onyx staff": {
   "name": "Onyx Staff",
   "rarity": null,
@@ -1597,6 +1872,31 @@
    }
   ],
   "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx tome": {
+  "name": "Onyx Tome",
+  "rarity": "UNCOMMON",
+  "classTag": "SHAMAN",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Parchment",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Silk Cloth",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
   "notEnough": false
  },
  "padded tunic": {
@@ -1844,6 +2144,46 @@
   "lastSeen": 1797621183962,
   "notEnough": false
  },
+ "rusty greatsword": {
+  "name": "Rusty Greatsword",
+  "rarity": "UNCOMMON",
+  "classTag": "MAGE",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Iron Ingot",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Iron Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797644123696,
+  "notEnough": false
+ },
+ "rusty halberd": {
+  "name": "Rusty Halberd",
+  "rarity": "UNCOMMON",
+  "classTag": "MAGE",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Iron Ingot",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Iron Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797644123696,
+  "notEnough": false
+ },
  "shade coat": {
   "name": "Shade Coat",
   "rarity": null,
@@ -1894,6 +2234,26 @@
   "lastSeen": 1797621170178,
   "notEnough": false
  },
+ "shadow ring": {
+  "name": "Shadow Ring",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rings",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
+  "notEnough": false
+ },
  "shaman boots": {
   "name": "Shaman Boots",
   "rarity": null,
@@ -1942,6 +2302,51 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "shaman robe": {
+  "name": "Shaman Robe",
+  "rarity": "RARE",
+  "classTag": "SHAMAN",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Silk Thread",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
+  "notEnough": false
+ },
+ "shield earring": {
+  "name": "Shield Earring",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rings",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
   "notEnough": false
  },
  "silk sash": {
@@ -2082,6 +2487,36 @@
    }
   ],
   "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "spiked mace": {
+  "name": "Spiked Mace",
+  "rarity": "UNCOMMON",
+  "classTag": "MAGE",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Bronze Ingot",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797644123696,
   "notEnough": false
  },
  "steel greataxe": {
@@ -2289,6 +2724,26 @@
   "lastSeen": 1797621170178,
   "notEnough": false
  },
+ "warrior's chain necklace": {
+  "name": "Warrior's Chain Necklace",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rings",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
+  "notEnough": false
+ },
  "wraith belt": {
   "name": "Wraith Belt",
   "rarity": null,
@@ -2352,6 +2807,56 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "wraith tome": {
+  "name": "Wraith Tome",
+  "rarity": "RARE",
+  "classTag": "SHAMAN",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Wraith Cloth",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Old Tome",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Wraith Essence",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819360,
+  "notEnough": false
+ },
+ "wraithcaller robe": {
+  "name": "Wraithcaller Robe",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Wraith Cloth",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rings",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Wraith Essence",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797634819291,
   "notEnough": false
  }
 }
