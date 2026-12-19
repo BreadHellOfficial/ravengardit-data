@@ -212,6 +212,16 @@
   "mainStat": 45.0,
   "statKind": "damage"
  },
+ "buckler": {
+  "name": "Buckler",
+  "kind": "OTHER",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
  "captain sword": {
   "name": "Captain Sword",
   "kind": "WEAPON",
@@ -222,6 +232,16 @@
   "rarity": "RARE",
   "mainStat": 50.0,
   "statKind": "damage"
+ },
+ "chainmail greaves": {
+  "name": "Chainmail Greaves",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 19.0,
+  "statKind": "defense"
  },
  "chaos ring": {
   "name": "Chaos Ring",
@@ -294,6 +314,26 @@
   "mainStat": 18.0,
   "statKind": "defense"
  },
+ "cursed bow": {
+  "name": "Cursed Bow",
+  "kind": "WEAPON",
+  "classes": [
+   "HUNTER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 83.0,
+  "statKind": "damage"
+ },
+ "cursed crystal": {
+  "name": "Cursed Crystal",
+  "kind": "WEAPON",
+  "classes": [
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 79.0,
+  "statKind": "damage"
+ },
  "cursed essence": {
   "name": "Cursed Essence",
   "kind": "MATERIAL",
@@ -309,6 +349,16 @@
   "rarity": "RARE",
   "mainStat": 4.0,
   "statKind": "defense"
+ },
+ "cursed greatsword": {
+  "name": "Cursed Greatsword",
+  "kind": "WEAPON",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 71.0,
+  "statKind": "damage"
  },
  "cursed iron rings": {
   "name": "Cursed Iron Rings",
@@ -326,6 +376,14 @@
   "mainStat": 0,
   "statKind": null
  },
+ "cursed ring": {
+  "name": "Cursed Ring",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "RARE",
+  "mainStat": 20.0,
+  "statKind": "damage"
+ },
  "cursed robe": {
   "name": "Cursed Robe",
   "kind": "ARMOR",
@@ -336,6 +394,16 @@
   "rarity": "RARE",
   "mainStat": 19.0,
   "statKind": "defense"
+ },
+ "cursed staff": {
+  "name": "Cursed Staff",
+  "kind": "WEAPON",
+  "classes": [
+   "SORCERER"
+  ],
+  "rarity": "RARE",
+  "mainStat": 81.0,
+  "statKind": "damage"
  },
  "cursed trousers": {
   "name": "Cursed Trousers",
@@ -366,6 +434,16 @@
   "rarity": "RARE",
   "mainStat": 0,
   "statKind": null
+ },
+ "dark scepter": {
+  "name": "Dark Scepter",
+  "kind": "WEAPON",
+  "classes": [
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 43.0,
+  "statKind": "damage"
  },
  "dark staff": {
   "name": "Dark Staff",
@@ -507,7 +585,9 @@
  "elm bow": {
   "name": "Elm Bow",
   "kind": "WEAPON",
-  "classes": [],
+  "classes": [
+   "HUNTER"
+  ],
   "rarity": "COMMON",
   "mainStat": 45.0,
   "statKind": "damage"
@@ -759,6 +839,17 @@
   "mainStat": 78.0,
   "statKind": "damage"
  },
+ "goblin robe": {
+  "name": "Goblin Robe",
+  "kind": "ARMOR",
+  "classes": [
+   "SORCERER",
+   "SHAMAN"
+  ],
+  "rarity": "RARE",
+  "mainStat": 21.0,
+  "statKind": "defense"
+ },
  "goblin sandals": {
   "name": "Goblin Sandals",
   "kind": "ARMOR",
@@ -791,6 +882,16 @@
   "rarity": "RARE",
   "mainStat": 18.0,
   "statKind": "defense"
+ },
+ "goblin war hammer": {
+  "name": "Goblin War Hammer",
+  "kind": "WEAPON",
+  "classes": [
+   "WARRIOR"
+  ],
+  "rarity": "RARE",
+  "mainStat": 82.0,
+  "statKind": "damage"
  },
  "gold dagger": {
   "name": "Gold Dagger",
@@ -1052,7 +1153,9 @@
  "iron mace": {
   "name": "Iron Mace",
   "kind": "WEAPON",
-  "classes": [],
+  "classes": [
+   "KNIGHT"
+  ],
   "rarity": "UNCOMMON",
   "mainStat": 39.0,
   "statKind": "damage"
@@ -1582,7 +1685,10 @@
  "quilted leggings": {
   "name": "Quilted Leggings",
   "kind": "ARMOR",
-  "classes": [],
+  "classes": [
+   "HUNTER",
+   "ASSASSIN"
+  ],
   "rarity": "COMMON",
   "mainStat": 10.0,
   "statKind": "defense"
@@ -2000,6 +2106,17 @@
   "mainStat": 56.84,
   "statKind": "damage"
  },
+ "soldier's chestplate": {
+  "name": "Soldier's Chestplate",
+  "kind": "ARMOR",
+  "classes": [
+   "KNIGHT",
+   "WARRIOR"
+  ],
+  "rarity": "UNCOMMON",
+  "mainStat": 16.0,
+  "statKind": "defense"
+ },
  "soldier's sabatons": {
   "name": "Soldier's Sabatons",
   "kind": "ARMOR",
@@ -2044,7 +2161,9 @@
  "steel dagger": {
   "name": "Steel Dagger",
   "kind": "WEAPON",
-  "classes": [],
+  "classes": [
+   "ASSASSIN"
+  ],
   "rarity": "UNCOMMON",
   "mainStat": 30.0,
   "statKind": "damage"
@@ -2120,7 +2239,9 @@
  "steel war hammer": {
   "name": "Steel War Hammer",
   "kind": "WEAPON",
-  "classes": [],
+  "classes": [
+   "WARRIOR"
+  ],
   "rarity": "UNCOMMON",
   "mainStat": 65.52,
   "statKind": "damage"

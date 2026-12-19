@@ -224,6 +224,31 @@
   "lastSeen": 1797617524165,
   "notEnough": false
  },
+ "buckler": {
+  "name": "Buckler",
+  "rarity": "UNCOMMON",
+  "classTag": "KNIGHT",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Steel Rivets",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Steel Sheet",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
+  "notEnough": false
+ },
  "captain sword": {
   "name": "Captain Sword",
   "rarity": null,
@@ -247,6 +272,31 @@
    }
   ],
   "lastSeen": 1797617524165,
+  "notEnough": false
+ },
+ "chainmail greaves": {
+  "name": "Chainmail Greaves",
+  "rarity": "UNCOMMON",
+  "classTag": "KNIGHT",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Steel Rings",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Bronze Ingot",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759200,
   "notEnough": false
  },
  "chaos ring": {
@@ -309,6 +359,51 @@
   "lastSeen": 1797621183962,
   "notEnough": false
  },
+ "cursed bow": {
+  "name": "Cursed Bow",
+  "rarity": "RARE",
+  "classTag": "HUNTER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Ironwood Lumber",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Cursed Bowstring",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Cursed Essence",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759199,
+  "notEnough": false
+ },
+ "cursed crystal": {
+  "name": "Cursed Crystal",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Crystal",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Cursed Essence",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
+  "notEnough": false
+ },
  "cursed gorget": {
   "name": "Cursed Gorget",
   "rarity": null,
@@ -334,6 +429,51 @@
   "lastSeen": 1797624701668,
   "notEnough": false
  },
+ "cursed greatsword": {
+  "name": "Cursed Greatsword",
+  "rarity": "RARE",
+  "classTag": "WARRIOR",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Cursed Iron Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Cursed Essence",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Cursed Iron Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759199,
+  "notEnough": false
+ },
+ "cursed ring": {
+  "name": "Cursed Ring",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Cursed Essence",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Cursed Iron Rings",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759199,
+  "notEnough": false
+ },
  "cursed robe": {
   "name": "Cursed Robe",
   "rarity": null,
@@ -347,6 +487,31 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "cursed staff": {
+  "name": "Cursed Staff",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Maple Lumber",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Cursed Essence",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
   "notEnough": false
  },
  "cursed trousers": {
@@ -387,6 +552,31 @@
    }
   ],
   "lastSeen": 1797634819031,
+  "notEnough": false
+ },
+ "dark scepter": {
+  "name": "Dark Scepter",
+  "rarity": "RARE",
+  "classTag": "SHAMAN",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Ironwood Lumber",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Crystal",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
   "notEnough": false
  },
  "dark staff": {
@@ -582,6 +772,26 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "elm bow": {
+  "name": "Elm Bow",
+  "rarity": "UNCOMMON",
+  "classTag": "HUNTER",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Elm Lumber",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Silk Bowstring",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759200,
   "notEnough": false
  },
  "ember boots": {
@@ -959,6 +1169,31 @@
   "lastSeen": 1797634819291,
   "notEnough": false
  },
+ "goblin robe": {
+  "name": "Goblin Robe",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Bone Fragment",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
+  "notEnough": false
+ },
  "goblin sandals": {
   "name": "Goblin Sandals",
   "rarity": null,
@@ -1002,6 +1237,31 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "goblin war hammer": {
+  "name": "Goblin War Hammer",
+  "rarity": "RARE",
+  "classTag": "WARRIOR",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Goblin Metal Ingot",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Bone Fragment",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Goblin Metal Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759199,
   "notEnough": false
  },
  "gold dagger": {
@@ -1202,6 +1462,46 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "iron dagger": {
+  "name": "Iron Dagger",
+  "rarity": "UNCOMMON",
+  "classTag": "ASSASSIN",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Iron Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Iron Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
+  "notEnough": false
+ },
+ "iron mace": {
+  "name": "Iron Mace",
+  "rarity": "UNCOMMON",
+  "classTag": "KNIGHT",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Iron Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Iron Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
   "notEnough": false
  },
  "knight belt": {
@@ -1969,6 +2269,31 @@
   "lastSeen": 1797617524165,
   "notEnough": false
  },
+ "quilted leggings": {
+  "name": "Quilted Leggings",
+  "rarity": "UNCOMMON",
+  "classTag": "HUNTER",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Cotton Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Linen Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Sheepskin",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759200,
+  "notEnough": false
+ },
  "raider harness": {
   "name": "Raider Harness",
   "rarity": null,
@@ -2042,6 +2367,31 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "reinforced shield": {
+  "name": "Reinforced Shield",
+  "rarity": "UNCOMMON",
+  "classTag": "KNIGHT",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Steel Rivets",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Steel Sheet",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
   "notEnough": false
  },
  "rogue boots": {
@@ -2439,6 +2789,31 @@
   "lastSeen": 1797621183962,
   "notEnough": false
  },
+ "soldier's chestplate": {
+  "name": "Soldier's Chestplate",
+  "rarity": "UNCOMMON",
+  "classTag": "KNIGHT",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Steel Rivets",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Steel Sheet",
+    "need": 6,
+    "have": 0
+   },
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759200,
+  "notEnough": false
+ },
  "sorcerer boots": {
   "name": "Sorcerer Boots",
   "rarity": null,
@@ -2519,6 +2894,26 @@
   "lastSeen": 1797644123696,
   "notEnough": false
  },
+ "steel dagger": {
+  "name": "Steel Dagger",
+  "rarity": "UNCOMMON",
+  "classTag": "ASSASSIN",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647759199,
+  "notEnough": false
+ },
  "steel greataxe": {
   "name": "Steel Greataxe",
   "rarity": null,
@@ -2597,6 +2992,26 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "steel war hammer": {
+  "name": "Steel War Hammer",
+  "rarity": "RARE",
+  "classTag": "WARRIOR",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 8,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797647757031,
   "notEnough": false
  },
  "stiletto dagger": {
