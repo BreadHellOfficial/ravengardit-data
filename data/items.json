@@ -1973,6 +1973,14 @@
   "mainStat": 36.0,
   "statKind": "damage"
  },
+ "silver talisman": {
+  "name": "Silver Talisman",
+  "kind": "ACCESSORY",
+  "classes": [],
+  "rarity": "UNCOMMON",
+  "mainStat": 0,
+  "statKind": null
+ },
  "silver war hammer": {
   "name": "Silver War Hammer",
   "kind": "WEAPON",
