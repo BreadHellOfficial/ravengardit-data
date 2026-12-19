@@ -15,6 +15,14 @@
    "Dark Leather x2, Dark Steel Rivets x3": 1
   }
  },
+ "iron dagger": {
+  "name": "Iron Dagger",
+  "times": 1,
+  "lastSeen": 1797697393045,
+  "outcomes": {
+   "Iron Ingot x1": 1
+  }
+ },
  "onyx boots": {
   "name": "Onyx Boots",
   "times": 1,

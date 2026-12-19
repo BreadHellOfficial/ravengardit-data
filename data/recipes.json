@@ -159,6 +159,66 @@
   "lastSeen": 1797621784514,
   "notEnough": false
  },
+ "bandage common": {
+  "name": "Bandage (Common)",
+  "rarity": "COMMON",
+  "classTag": null,
+  "crowns": 5,
+  "materials": [
+   {
+    "name": "Medical Cloth",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Healing Herb",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797695133789,
+  "notEnough": false
+ },
+ "bandage rare": {
+  "name": "Bandage (Rare)",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Enchanted Medical Cloth",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Restorative Essence",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797695133789,
+  "notEnough": false
+ },
+ "bandage uncommon": {
+  "name": "Bandage (Uncommon)",
+  "rarity": "UNCOMMON",
+  "classTag": null,
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Fine Medical Cloth",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Medical Tonic",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797689027032,
+  "notEnough": false
+ },
  "bronze dagger": {
   "name": "Bronze Dagger",
   "rarity": null,
@@ -884,6 +944,26 @@
   "lastSeen": 1797621784514,
   "notEnough": false
  },
+ "ember robe rare": {
+  "name": "Ember Robe (Rare)",
+  "rarity": "RARE",
+  "classTag": "SORCERER",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Enchanted Cloth",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Ember Core",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707905609,
+  "notEnough": false
+ },
  "ember staff": {
   "name": "Ember Staff",
   "rarity": null,
@@ -1347,6 +1427,81 @@
    }
   ],
   "lastSeen": 1797621210039,
+  "notEnough": false
+ },
+ "health potion common": {
+  "name": "Health Potion (Common)",
+  "rarity": "COMMON",
+  "classTag": null,
+  "crowns": 5,
+  "materials": [
+   {
+    "name": "Herbal Root",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Empty Vial",
+    "need": 1,
+    "have": 0
+   },
+   {
+    "name": "Herbal Extract",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797695156823,
+  "notEnough": false
+ },
+ "health potion rare": {
+  "name": "Health Potion (Rare)",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Blood Root",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Empty Vial",
+    "need": 1,
+    "have": 0
+   },
+   {
+    "name": "Superior Extract",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797695156823,
+  "notEnough": false
+ },
+ "health potion uncommon": {
+  "name": "Health Potion (Uncommon)",
+  "rarity": "UNCOMMON",
+  "classTag": null,
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Golden Leaf Root",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Empty Vial",
+    "need": 1,
+    "have": 0
+   },
+   {
+    "name": "Refined Extract",
+    "need": 1,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797689213283,
   "notEnough": false
  },
  "heavy belt": {
@@ -1969,6 +2124,26 @@
   "lastSeen": 1797621780944,
   "notEnough": false
  },
+ "old belt uncommon": {
+  "name": "Old Belt (Uncommon)",
+  "rarity": "UNCOMMON",
+  "classTag": null,
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Leather Strips",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707904405,
+  "notEnough": false
+ },
  "onyx boots": {
   "name": "Onyx Boots",
   "rarity": null,
@@ -1994,6 +2169,31 @@
   "lastSeen": 1797621780944,
   "notEnough": false
  },
+ "onyx boots uncommon": {
+  "name": "Onyx Boots (Uncommon)",
+  "rarity": "UNCOMMON",
+  "classTag": "SORCERER",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Hardened Leather",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silk Cloth",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707904405,
+  "notEnough": false
+ },
  "onyx earring": {
   "name": "Onyx Earring",
   "rarity": null,
@@ -2012,6 +2212,26 @@
    }
   ],
   "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx earring rare": {
+  "name": "Onyx Earring (Rare)",
+  "rarity": "RARE",
+  "classTag": null,
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Onyx Shard",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rings",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707905632,
   "notEnough": false
  },
  "onyx halberd": {
@@ -2122,6 +2342,31 @@
    }
   ],
   "lastSeen": 1797621780944,
+  "notEnough": false
+ },
+ "onyx robe uncommon": {
+  "name": "Onyx Robe (Uncommon)",
+  "rarity": "UNCOMMON",
+  "classTag": "SORCERER",
+  "crowns": 20,
+  "materials": [
+   {
+    "name": "Silk Cloth",
+    "need": 4,
+    "have": 0
+   },
+   {
+    "name": "Onyx Shard",
+    "need": 2,
+    "have": 0
+   },
+   {
+    "name": "Silver Rings",
+    "need": 2,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707904405,
   "notEnough": false
  },
  "onyx scepter": {
@@ -2247,6 +2492,31 @@
    }
   ],
   "lastSeen": 1797621170178,
+  "notEnough": false
+ },
+ "plate boots rare": {
+  "name": "Plate Boots (Rare)",
+  "rarity": "RARE",
+  "classTag": "KNIGHT",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Rivets",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Sheet",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707905354,
   "notEnough": false
  },
  "platinum earring": {
@@ -2492,6 +2762,31 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "royal dagger rare": {
+  "name": "Royal Dagger (Rare)",
+  "rarity": "RARE",
+  "classTag": "ASSASSIN",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Dark Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Dark Leather",
+    "need": 3,
+    "have": 0
+   },
+   {
+    "name": "Dark Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707905354,
   "notEnough": false
  },
  "rusty greatsword": {
@@ -2972,6 +3267,26 @@
    }
   ],
   "lastSeen": 1797621183962,
+  "notEnough": false
+ },
+ "steel mace rare": {
+  "name": "Steel Mace (Rare)",
+  "rarity": "RARE",
+  "classTag": "KNIGHT",
+  "crowns": 110,
+  "materials": [
+   {
+    "name": "Steel Ingot",
+    "need": 5,
+    "have": 0
+   },
+   {
+    "name": "Steel Rivets",
+    "need": 3,
+    "have": 0
+   }
+  ],
+  "lastSeen": 1797707905354,
   "notEnough": false
  },
  "steel sword": {
